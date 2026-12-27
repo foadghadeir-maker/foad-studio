@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>فواد | استودیوی خلاقیت</title>
+<style>
+:root{--gold:#d6b46a;--bg:#101010;--panel:#1b1b1b;--muted:#bdb7aa;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#111;color:var(--white);line-height:1.8}
+a{color:inherit;text-decoration:none}
+header{background:linear-gradient(135deg,#080808,#242018);border-bottom:1px solid #574728;padding:18px 16px 24px;text-align:center}
+.brand{font-size:clamp(22px,5vw,34px);font-weight:800;color:var(--gold);margin:0}
+.subtitle{margin:3px 0 12px;color:#eee}
+.phone{display:inline-block;font-size:clamp(25px,7vw,42px);font-weight:900;letter-spacing:1px;color:#fff;background:#000;border:2px solid var(--gold);border-radius:14px;padding:5px 18px;direction:ltr}
+.phone-label{color:var(--gold);font-size:14px;margin:6px 0 0}
+nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;padding:12px;background:#181818}
+nav a{color:var(--gold);font-size:14px}
+main{max-width:1050px;margin:auto;padding:20px 15px}
+.hero{padding:36px 18px;text-align:center;background:linear-gradient(145deg,#1c1c1c,#111);border:1px solid #493b22;border-radius:18px}
+h1{font-size:clamp(24px,5vw,36px);margin:0 0 8px}
+h2{color:var(--gold);font-size:23px}
+.gold{color:var(--gold)}
+.btn{display:inline-block;border:0;border-radius:10px;padding:11px 18px;background:var(--gold);color:#111;font-weight:bold;cursor:pointer;font-family:inherit}
+.btn.secondary{background:#333;color:#fff;border:1px solid #666}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid #393126;border-radius:14px;padding:17px}
+.card h3{color:var(--gold);margin:0 0 5px}
+section{margin:28px 0}
+.muted{color:var(--muted)}
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.sample{background:#1a1a1a;border:1px solid #3a3327;border-radius:13px;padding:10px;overflow:hidden}
+.sample img,.sample video{width:100%;max-height:230px;object-fit:contain;background:#080808;border-radius:8px}
+.sample h3{font-size:16px;margin:7px 0 0;color:var(--gold)}
+.sample p{font-size:13px;margin:2px 0 8px;color:#ccc}
+.actions{display:flex;gap:7px;flex-wrap:wrap}
+.actions button{font-size:12px;padding:7px 10px}
+input,textarea{width:100%;padding:11px;margin:6px 0 12px;border-radius:8px;border:1px solid #555;background:#101010;color:#fff;font:inherit}
+label{font-size:14px;color:#ddd}
+footer{text-align:center;padding:22px;color:#aaa;border-top:1px solid #333}
+#adminPanel{display:none}
+.notice{font-size:12px;color:#c9b98f;margin-top:8px}
+@media(max-width:480px){nav{gap:12px}.hero{padding:25px 12px}}
+</style>
+</head>
+<body>
+<header>
+  <p class="brand">فواد | استودیوی خلاقیت</p>
+  <p class="subtitle">طراحی و تولید محتوای حرفه‌ای</p>
+  <a class="phone" href="tel:09010705514">۰۹۰۱۰۷۰۵۵۱۴</a>
+  <p class="phone-label">برای سفارش و مشاوره تماس بگیرید</p>
+</header>
+<nav>
+  <a href="#services">خدمات</a><a href="#samples">نمونه‌کارها</a><a href="#order">ثبت سفارش</a><a href="#contact">تماس</a><a href="#admin">مدیریت</a>
+</nav>
+<main>
+  <section class="hero">
+    <h1>ایده‌ات را به محتوای جذاب تبدیل کن!</h1>
+    <p class="muted">از طراحی کاور تا تدوین ویدیو؛ محتوایی بساز که دیده شود.</p>
+    <a class="btn" href="#samples">دیدن نمونه‌کارها</a>
+  </section>
+
+  <section id="services">
+    <h2>خدمات استودیو</h2>
+    <div class="cards">
+      <div class="card"><h3>🎬 ادیت ویدیو</h3><p class="muted">تدوین کلیپ، ویدیوهای کوتاه و محتوای شبکه‌های اجتماعی.</p></div>
+      <div class="card"><h3>🖼️ طراحی کاور</h3><p class="muted">طراحی کاور برای روبیکا، آپارات و کانال‌های محتوایی.</p></div>
+      <div class="card"><h3>✨ پوستر و بنر</h3><p class="muted">طراحی پوستر و بنر تبلیغاتی با ظاهر حرفه‌ای.</p></div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <h2>نمونه‌کارها</h2>
+    <p class="muted">برای دیدن نمونه‌کارها، مواردی که مدیر اضافه می‌کند در همین مرورگر نمایش داده می‌شوند.</p>
+    <div id="sampleList" class="samples"><p class="muted">هنوز نمونه‌کاری ثبت نشده است.</p></div>
+  </section>
+
+  <section id="order">
+    <h2>ثبت سفارش</h2>
+    <div class="card">
+      <p>برای ثبت سفارش، موضوع کار و توضیحات را بنویسید و از طریق پیامک ارسال کنید.</p>
+      <label>نوع سفارش</label><input id="orderType" placeholder="مثلاً طراحی کاور یا ادیت ویدیو">
+      <label>توضیحات سفارش</label><textarea id="orderDetails" rows="4" placeholder="جزئیات سفارش شما..."></textarea>
+      <a class="btn" id="smsOrder" href="sms:09010705514">ارسال درخواست با پیامک</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>راه‌های ارتباطی</h2>
+    <div class="card">
+      <p>شماره تماس: <strong class="gold" dir="ltr">۰۹۰۱۰۷۰۵۵۱۴</strong></p>
+      <a class="btn" href="tel:09010705514">تماس مستقیم</a>
+    </div>
+  </section>
+
+  <section id="admin">
+    <h2>مدیریت نمونه‌کارها</h2>
+    <div class="card" id="loginBox">
+      <label>رمز ورود مدیر</label>
+      <input id="adminPassword" type="password" placeholder="رمز مدیریت">
+      <button class="btn" id="loginBtn" type="button">ورود به مدیریت</button>
+      <p class="notice">توجه: این ورود فقط برای نسخه آزمایشی روی همین دستگاه است و برای سایت عمومی امن نیست.</p>
+    </div>
+    <div class="card" id="adminPanel">
+      <h3>افزودن نمونه‌کار</h3>
+      <label>عنوان نمونه‌کار</label><input id="sampleTitle" placeholder="عنوان">
+      <label>توضیحات</label><textarea id="sampleDescription" rows="2" placeholder="توضیح کوتاه"></textarea>
+      <label>انتخاب عکس یا ویدیو از گوشی</label><input id="sampleFile" type="file" accept="image/*,video/*">
+      <button class="btn" id="addSample" type="button">افزودن نمونه‌کار</button>
+      <button class="btn secondary" id="logoutBtn" type="button">خروج از مدیریت</button>
+      <p class="notice">نمونه‌کارها فقط در حافظه همین مرورگر ذخیره می‌شوند. برای نمایش عمومی به همه بازدیدکنندگان، سایت باید به فضای ذخیره‌سازی آنلاین متصل شود.</p>
+    </div>
+  </section>
+</main>
+<footer>فواد | استودیوی خلاقیت · طراحی و تولید محتوا</footer>
+<script>
+const DB_NAME='FoadCreativeStudioDB', STORE='samples';
+let db;
+function openDB(){
+ return new Promise((resolve,reject)=>{
+  const req=indexedDB.open(DB_NAME,1);
+  req.onupgradeneeded=()=>{const d=req.result;if(!d.objectStoreNames.contains(STORE))d.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});};
+  req.onsuccess=()=>{db=req.result;resolve(db)};req.onerror=()=>reject(req.error);
+ });
+}
+function allSamples(){return new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+function addRecord(data){return new Promise((resolve,reject)=>{const r=db.transaction(STORE,'readwrite').objectStore(STORE).add(data);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+function updateRecord(data){return new Promise((resolve,reject)=>{const r=db.transaction(STORE,'readwrite').objectStore(STORE).put(data);r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error);});}
+function deleteRecord(id){return new Promise((resolve,reject)=>{const r=db.transaction(STORE,'readwrite').objectStore(STORE).delete(id);r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error);});}
+async function renderSamples(){
+ const list=document.getElementById('sampleList');const items=await allSamples();list.innerHTML='';
+ if(!items.length){list.innerHTML='<p class="muted">هنوز نمونه‌کاری ثبت نشده است.</p>';return;}
+ for(const item of items){
+  const card=document.createElement('article');card.className='sample';
+  const url=URL.createObjectURL(item.blob);
+  const media=item.kind.startsWith('video/')?document.createElement('video'):document.createElement('img');
+  media.src=url;if(media.tagName==='VIDEO')media.controls=true;else media.alt=item.title;
+  const title=document.createElement('h3');title.textContent=item.title;
+  const desc=document.createElement('p');desc.textContent=item.description||'';
+  card.append(media,title,desc);
+  if(document.getElementById('adminPanel').style.display==='block'){
+   const actions=document.createElement('div');actions.className='actions';
+   const edit=document.createElement('button');edit.className='btn secondary';edit.textContent='ویرایش';
+   edit.onclick=async()=>{const t=prompt('عنوان جدید:',item.title);if(t===null)return;const d=prompt('توضیحات جدید:',item.description||'');if(d===null)return;item.title=t.trim()||item.title;item.description=d;await updateRecord(item);renderSamples();};
+   const del=document.createElement('button');del.className='btn secondary';del.textContent='حذف';
+   del.onclick=async()=>{if(confirm('این نمونه‌کار حذف شود؟')){await deleteRecord(item.id);renderSamples();}};
+   actions.append(edit,del);card.append(actions);
+  }
+  list.append(card);
+ }
+}
+document.getElementById('loginBtn').onclick=()=>{
+ if(document.getElementById('adminPassword').value==='King@2027'){
+  document.getElementById('loginBox').style.display='none';document.getElementById('adminPanel').style.display='block';renderSamples();
+ }else alert('رمز ورود اشتباه است.');
+};
+document.getElementById('logoutBtn').onclick=()=>{document.getElementById('adminPanel').style.display='none';document.getElementById('loginBox').style.display='block';document.getElementById('adminPassword').value='';renderSamples();};
+document.getElementById('addSample').onclick=async()=>{
+ const file=document.getElementById('sampleFile').files[0];
+ if(!file){alert('اول یک عکس یا ویدیو انتخاب کن.');return;}
+ const title=document.getElementById('sampleTitle').value.trim()||file.name;
+ const description=document.getElementById('sampleDescription').value.trim();
+ await addRecord({title,description,blob:file,kind:file.type});
+ document.getElementById('sampleTitle').value='';document.getElementById('sampleDescription').value='';document.getElementById('sampleFile').value='';
+ await renderSamples();alert('نمونه‌کار اضافه شد.');
+};
+document.getElementById('smsOrder').onclick=(e)=>{
+ const type=document.getElementById('orderType').value.trim();
+ const details=document.getElementById('orderDetails').value.trim();
+ e.currentTarget.href='sms:09010705514?body='+encodeURIComponent('نوع سفارش: '+type+'\nتوضیحات: '+details);
+};
+(async()=>{try{await openDB();await renderSamples();}catch(e){document.getElementById('sampleList').textContent='مرورگر شما امکان ذخیره‌سازی نمونه‌کار را فراهم نکرد.';}})();
+</script>
+</body>
+</html>
